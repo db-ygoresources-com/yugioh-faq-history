@@ -1,7 +1,11 @@
 {
   "cid": 4333,
-  "databaseDate": "0000-00-00",
-  "FAQ": {},
+  "databaseDate": "2012-07-20",
+  "FAQ": {
+    "0": [
+      "鳥獣族モンスターにのみ、装備させる事ができます。"
+    ]
+  },
   "pendulumFAQ": {},
   "listedQAs": []
 }
